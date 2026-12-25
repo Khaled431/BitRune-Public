@@ -23,6 +23,7 @@
   "clientJvm9Arguments": [
     "-XX:+DisableAttachMechanism",
     "-Xmx1G",
+    "-XX:VMOptionsFile=client.vmoptions",
     "-Xss2m",
     "-XX:CompileThreshold=1500",
     "-Djna.nosys=true",
@@ -76,352 +77,482 @@
     {
       "name": "117hd-desktop-1.5.2.7-bitrune.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/117hd-desktop-1.5.2.7-bitrune.jar",
-      "hash": "a18c155cc26bdaec70ea7dc8ed408a31b67897e53a10360aa03002bfcc7568b0",
+      "hash": "7d398f4c91cacacf8df5526ac73827172d9ac83584a8e1c75943f587a5bc9363",
       "structure": "117hd-desktop-1.5.2.7-bitrune.jar",
-      "size": 9283167
+      "size": 8903909
     },
     {
       "name": "aopalliance-1.0.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/aopalliance-1.0.jar",
-      "hash": "0addec670fedcd3f113c5c8091d783280d23f75e3acb841b61a9cdb079376a08",
+      "hash": "4ac234c91117b71325b68835f73273a9b3e41122fa2b6890d7ed282df5814068",
       "structure": "aopalliance-1.0.jar",
-      "size": 4467
+      "size": 3729
     },
     {
       "name": "autocomplete-3.1.1.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/autocomplete-3.1.1.jar",
-      "hash": "c28575ea4256ce6fce57e820fd467b851c2bd4d816c8c51c24699ef832f91f7d",
+      "hash": "5258f2fd7e8ae0ce93baa5d5332c3ab5fc2dedb6b971b8ab96dfacf2a4d218b2",
       "structure": "autocomplete-3.1.1.jar",
-      "size": 153177
+      "size": 134248
     },
     {
       "name": "bcprov-jdk15on-1.59.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/bcprov-jdk15on-1.59.jar",
-      "hash": "1c31e44e331d25e46d293b3e8ee2d07028a67db011e74cb2443285aed1d59c85",
+      "hash": "f776cf9aa734168f43b8ae2672415ef9a92225c704cf0d9e5e7abdde84bd2230",
       "structure": "bcprov-jdk15on-1.59.jar",
-      "size": 4092400
+      "size": 880313
     },
     {
       "name": "client-1.13.9-SNAPSHOT.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/client-1.13.9-SNAPSHOT.jar",
-      "hash": "2f8a6d2df83d8f0881e10644030c448eced7d1f366a497fdb1ee8b40728ef2f2",
+      "hash": "0c83605dd83e559d818c184efcef99195b3ea89492041f7fc0f9e8e4ce4eff59",
       "structure": "client-1.13.9-SNAPSHOT.jar",
-      "size": 6246850
+      "size": 5436564
     },
     {
       "name": "commons-lang3-3.7.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/commons-lang3-3.7.jar",
-      "hash": "6e8dc31e046508d9953c96534edf0c2e0bfe6f468966b5b842b3f87e43b6a847",
+      "hash": "954eeb9b0780e8fe672070051d75c1685d83133b4c5d5f4ec92b11607b443c0d",
       "structure": "commons-lang3-3.7.jar",
-      "size": 499634
+      "size": 410542
     },
     {
       "name": "commons-text-1.2.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/commons-text-1.2.jar",
-      "hash": "d4a57bbc1627da7c391308fd0fe910b83170fb66afd117236a5b111d2db1590b",
+      "hash": "b96dbb271485d6654ef2df2f99ac4a7615f4a33c413973678fffa6fdcfcf6e12",
       "structure": "commons-text-1.2.jar",
-      "size": 136544
+      "size": 111042
     },
     {
       "name": "discord-1.4.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/discord-1.4.jar",
-      "hash": "6409723fd13496386dfb1335a9794dc0919db6132522f2b7486d6734fc5df6e5",
+      "hash": "afb840f1c19d50998a15caa4fe54d0eadc73419e3aa27b4a256a7e5d05c8d937",
       "structure": "discord-1.4.jar",
-      "size": 681590
+      "size": 644894
     },
     {
       "name": "flatlaf-3.2.5-rl4.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/flatlaf-3.2.5-rl4.jar",
-      "hash": "c518fa0427c7f6029b115541c0dbcf633fc89a65467f8472c52bb71fe18b559c",
+      "hash": "c9f921c6c68e91b62128de0070b0198bc4502b488d113de2ddad4353c98aeb11",
       "structure": "flatlaf-3.2.5-rl4.jar",
-      "size": 792432
+      "size": 697472
     },
     {
       "name": "flatlaf-extras-3.2.5-rl4.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/flatlaf-extras-3.2.5-rl4.jar",
-      "hash": "8ed1c0ecc09bdaf7224e3750bf3fa29266295f902d3ceeaa1380b26c888b761f",
+      "hash": "02769a40b904ec5f6d3f958996f0083c836206346fd39a26c68ce93365c671e7",
       "structure": "flatlaf-extras-3.2.5-rl4.jar",
-      "size": 114738
+      "size": 101543
     },
     {
       "name": "gson-2.8.5.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/gson-2.8.5.jar",
-      "hash": "233a0149fc365c9f6edbd683cfe266b19bdc773be98eabdaf6b3c924b48e7d81",
+      "hash": "efcddf8022b356d565f0299a91314839754a78edae3c07135d58a3e4dfb76abb",
       "structure": "gson-2.8.5.jar",
-      "size": 241622
+      "size": 206286
     },
     {
       "name": "guava-23.2-jre.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/guava-23.2-jre.jar",
-      "hash": "5be9a7d05ba0ccd74708bc8018ae412255f85843c0b92302e9b9befa6ed52564",
+      "hash": "175c8a408c9e9b6f43fbe78ce6c8f53d3beb36258ef3d7e803d9c149824c097a",
       "structure": "guava-23.2-jre.jar",
-      "size": 2649860
+      "size": 2249446
     },
     {
       "name": "guice-4.1.0-no_aop.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/guice-4.1.0-no_aop.jar",
-      "hash": "9264c6931c431e928dc64adc842584d5f57d17b2f3aff29221f2b3fdea673dad",
+      "hash": "d294d36cba1c87aeda7daa4141a2de73b36530c79f5324766efdcd0245713b35",
       "structure": "guice-4.1.0-no_aop.jar",
-      "size": 428603
+      "size": 368080
     },
     {
       "name": "http-api-1.2.27.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/http-api-1.2.27.jar",
-      "hash": "f5885d98b93efef2042c053082a1680570043043018afe8067c669aa919e769c",
+      "hash": "750932e742eb8720bf288c4ede5528a25dc2591d0edd9b73223d45b95cc7aa1b",
       "structure": "http-api-1.2.27.jar",
-      "size": 39226
+      "size": 30922
     },
     {
       "name": "injected-client-1.13.9-SNAPSHOT.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/injected-client-1.13.9-SNAPSHOT.jar",
-      "hash": "f3cd84aa7290e985ebaac7ec63821c90e0faa4a623879b837b08bf7f9619ece1",
+      "hash": "3b5b9ea10ccf21f07b05cfb3eda8f0750298d28679d9288d6c252ab873843d2c",
       "structure": "injected-client-1.13.9-SNAPSHOT.jar",
-      "size": 1359495
+      "size": 1359049
     },
     {
       "name": "jagexauth-0.3.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/jagexauth-0.3.jar",
-      "hash": "36048b7c23726906bd2cba4318ab56a4d9d330a7392ce5fd63910379d941ad18",
+      "hash": "15394675d4ec8e3adb4b1f785a15357c467f055f12584f586336fbae94834f36",
       "structure": "jagexauth-0.3.jar",
-      "size": 1045209
+      "size": 1000895
     },
     {
       "name": "javax.inject-1.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/javax.inject-1.jar",
-      "hash": "91c77044a50c481636c32d916fd89c9118a72195390452c81065080f957de7ff",
+      "hash": "8419949a5359a6c9c545fb8f8e29e7abb0248963affe6c5296ecdbc656981fca",
       "structure": "javax.inject-1.jar",
-      "size": 2497
+      "size": 2191
     },
     {
       "name": "jna-5.9.0.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/jna-5.9.0.jar",
-      "hash": "eafcc780b445434d3c5ae7fa2fb6665de1a7560d537d2c408a8e80cd14d27161",
+      "hash": "68992bbf7dd0edf8985adf67cfae19cda1987ee3b085cad703c528745dfe2dc0",
       "structure": "jna-5.9.0.jar",
-      "size": 1729586
+      "size": 698118
     },
     {
       "name": "jna-platform-5.9.0.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/jna-platform-5.9.0.jar",
-      "hash": "1903bc6d87f3ab92023957b91f45a9c8eb3515bad030356ce977201e5141b724",
+      "hash": "fe18d4d81b7274e809d556cc985d4a9fcbe3f5130e54f012b417bbda90110bdf",
       "structure": "jna-platform-5.9.0.jar",
-      "size": 1343236
+      "size": 1214384
     },
     {
       "name": "jopt-simple-5.0.1.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/jopt-simple-5.0.1.jar",
-      "hash": "9f0c8d50fa4b79b6ff1502dbec8502179d6b9497cacbe17a13074001aed537ec",
+      "hash": "ddcd86f33b24f16679895fdf40c0f141fb9f0463e6c8b2d2286cb43c18557316",
       "structure": "jopt-simple-5.0.1.jar",
-      "size": 78826
+      "size": 61960
     },
     {
       "name": "jshell-1.13.9-SNAPSHOT.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/jshell-1.13.9-SNAPSHOT.jar",
-      "hash": "754951644dd37493b4adfbce6ea2fa9025d50f14317340c1d7e69356436dfe99",
+      "hash": "3ac9b7570fbcd694e931d5a51d5c06399e892afb1089159f48c1e046026679fe",
       "structure": "jshell-1.13.9-SNAPSHOT.jar",
-      "size": 23294
+      "size": 20102
     },
     {
       "name": "json-20220320.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/json-20220320.jar",
-      "hash": "1edf7fcea79a16b8dfdd3bc988ddec7f8908b1f7762fdf00d39acb037542747a",
+      "hash": "6c9bfd9e5d71fb08deb5fdcb1d646aeec5b8e3cf80463a80a29a5d07cca29024",
       "structure": "json-20220320.jar",
-      "size": 70939
+      "size": 57108
     },
     {
       "name": "jsr305-3.0.2.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/jsr305-3.0.2.jar",
-      "hash": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7",
+      "hash": "45305476061261c704234afbbfe0fa3d2dd8a9c52a14e6374cff42c4156c4e1a",
       "structure": "jsr305-3.0.2.jar",
-      "size": 19936
+      "size": 16783
     },
     {
       "name": "jsvg-1.2.0.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/jsvg-1.2.0.jar",
-      "hash": "912f37d85deaaf5b747700f5bd3761a93b14a5161900e7436cff386b6176118a",
+      "hash": "048c0fdcf3aa3bbe84f5ec8951630fa37fed0ed7349bb4e1ef9967a4c3cdb298",
       "structure": "jsvg-1.2.0.jar",
-      "size": 499132
+      "size": 436894
     },
     {
       "name": "logback-classic-1.2.9.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/logback-classic-1.2.9.jar",
-      "hash": "ad745cc243805800d1ebbf5b7deba03b37c95885e6bce71335a73f7d6d0f14ee",
+      "hash": "063bb3ccc0f4a971f87daba9359d5d41fa42259df15ea5025b359a78aebbb606",
       "structure": "logback-classic-1.2.9.jar",
-      "size": 233855
+      "size": 196303
     },
     {
       "name": "logback-core-1.2.9.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/logback-core-1.2.9.jar",
-      "hash": "4a9ef7ed809b1fbc6992bf87d404087c247e7a9766e25bb84377b58ed5c9eb58",
+      "hash": "9ff1eb93d28583741a2cac58ae12865fc82ab78f47994ae40482a7abe70d2dc8",
       "structure": "logback-core-1.2.9.jar",
-      "size": 454201
+      "size": 384663
     },
     {
       "name": "lwjgl-3.3.2-natives-linux-arm64.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/lwjgl-3.3.2-natives-linux-arm64.jar",
-      "hash": "f4f4c13cd70224ec443753837f6652ec7ed11c5857ffc3e7d03e216aef6e663b",
+      "hash": "3ae49162acc5f744bcb9a601a3285c9a61de3e3e759416b60251fbe049c67939",
       "structure": "lwjgl-3.3.2-natives-linux-arm64.jar",
-      "size": 90795
+      "size": 83622,
+      "platform": [
+        {
+          "name": "linux",
+          "arch": "aarch64"
+        }
+      ]
     },
     {
       "name": "lwjgl-3.3.2-natives-linux.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/lwjgl-3.3.2-natives-linux.jar",
-      "hash": "89f53089a5f8a983db25140a1c94c72fe2a8f56feb6ddb597f55b8329ce5b400",
+      "hash": "ec832f0dfc3f242b1e02ed2ad8bf505082fdd06341f72649802864d3f1d9b94d",
       "structure": "lwjgl-3.3.2-natives-linux.jar",
-      "size": 114144
+      "size": 104588,
+      "platform": [
+        {
+          "name": "linux",
+          "arch": "amd64"
+        }
+      ]
     },
     {
       "name": "lwjgl-3.3.2-natives-macos-arm64.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/lwjgl-3.3.2-natives-macos-arm64.jar",
-      "hash": "ebb8474ad3c19b906649ac41cef62314fd9b355cea5509d9be0c8728db7a6c38",
+      "hash": "aef041c29c7b9a32996a60f0955fba6053875fd3dad02ff495f6ea522a6c561a",
       "structure": "lwjgl-3.3.2-natives-macos-arm64.jar",
-      "size": 48270
+      "size": 45088,
+      "platform": [
+        {
+          "name": "macos",
+          "arch": "aarch64"
+        }
+      ]
     },
     {
       "name": "lwjgl-3.3.2-natives-macos.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/lwjgl-3.3.2-natives-macos.jar",
-      "hash": "62603b9a92c789f0beb8ec25052f278d6f9ce02c6687c8f1afbc7483da54131a",
+      "hash": "cdf6ccd29b5b1614b8dd909f89a27fb8f2f64c97031f168012e30052b3409792",
       "structure": "lwjgl-3.3.2-natives-macos.jar",
-      "size": 60240
+      "size": 56035,
+      "platform": [
+        {
+          "name": "macos",
+          "arch": "x86_64"
+        }
+      ]
     },
     {
       "name": "lwjgl-3.3.2-natives-windows-arm64.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/lwjgl-3.3.2-natives-windows-arm64.jar",
-      "hash": "1575d4e2e789b411b3a193ac04a2c2d53dbc504de80a560578191c1c7d79e5ee",
+      "hash": "529919f9c482c2ad5d955da6403c1e66aba121193aa6245de06cf7d3f6fa2516",
       "structure": "lwjgl-3.3.2-natives-windows-arm64.jar",
-      "size": 133200
+      "size": 124487,
+      "platform": [
+        {
+          "name": "windows",
+          "arch": "aarch64"
+        }
+      ]
     },
     {
       "name": "lwjgl-3.3.2-natives-windows-x86.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/lwjgl-3.3.2-natives-windows-x86.jar",
-      "hash": "21e6f5c1c68a171398daf7785ffb2797da89242f90d19e24236563f7c0b1f7e0",
+      "hash": "2cdba45cc3c45df601996ea341dc383c421307cd24527d045a021d9c9a118a8a",
       "structure": "lwjgl-3.3.2-natives-windows-x86.jar",
-      "size": 139365
+      "size": 130615,
+      "platform": [
+        {
+          "name": "windows",
+          "arch": "x86"
+        }
+      ]
     },
     {
       "name": "lwjgl-3.3.2-natives-windows.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/lwjgl-3.3.2-natives-windows.jar",
-      "hash": "ebc65354b64a33659cc642446dc15c6d62a4bd0ae15c9a6a4a3adbcd71f1f690",
+      "hash": "df3ee60a9bb22e68bd387707af6f20a7b4351bbcdc1ff7669b7c21c0688d3784",
       "structure": "lwjgl-3.3.2-natives-windows.jar",
-      "size": 164993
+      "size": 154349,
+      "platform": [
+        {
+          "name": "windows",
+          "arch": "amd64"
+        }
+      ]
     },
     {
       "name": "lwjgl-3.3.2.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/lwjgl-3.3.2.jar",
-      "hash": "f8016606e74f3cafd63eae07b1331f903f999c9f40726c838399a144c3809217",
+      "hash": "dca4b659298ad7b44f80e27e19e4e6c4d9a2f73353537cab008f2f1febffa585",
       "structure": "lwjgl-3.3.2.jar",
-      "size": 786196
+      "size": 683586
     },
     {
       "name": "lwjgl-opencl-3.3.2.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/lwjgl-opencl-3.3.2.jar",
-      "hash": "da0392abcea5121f5edd9042012600584ac628f4a18fcf5c1bce60f3f9f6a33a",
+      "hash": "c30f97dea3a792d9ea1412a29fbdb740aecc98d151b2fd61443b93bc2cc4ccf7",
       "structure": "lwjgl-opencl-3.3.2.jar",
-      "size": 238152
+      "size": 202529
     },
     {
       "name": "lwjgl-opengl-3.3.2-natives-linux-arm64.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/lwjgl-opengl-3.3.2-natives-linux-arm64.jar",
-      "hash": "836e5641627f7bf3c966c93946f400cb77cdf65b8a347763e55e069d313e6def",
+      "hash": "12bc84d3cd75ed332576d233aae08a0bb23a279922b9a55df47064940f7e9d3b",
       "structure": "lwjgl-opengl-3.3.2-natives-linux-arm64.jar",
-      "size": 58627
+      "size": 53087,
+      "platform": [
+        {
+          "name": "linux",
+          "arch": "aarch64"
+        }
+      ]
     },
     {
       "name": "lwjgl-opengl-3.3.2-natives-linux.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/lwjgl-opengl-3.3.2-natives-linux.jar",
-      "hash": "8956bca64d2851dc14ec6bfbfc55ce35fdff89270b5f2a3c9f70aea77f6d1e17",
+      "hash": "b2df697b7967a38da55e00c10f84f3ee030fd79f62012eeb8ba897c104cc39df",
       "structure": "lwjgl-opengl-3.3.2-natives-linux.jar",
-      "size": 80464
+      "size": 71482,
+      "platform": [
+        {
+          "name": "linux",
+          "arch": "amd64"
+        }
+      ]
     },
     {
       "name": "lwjgl-opengl-3.3.2-natives-macos-arm64.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/lwjgl-opengl-3.3.2-natives-macos-arm64.jar",
-      "hash": "3120ecbcccf31f36064f260fa0127b4a359097a294ac5b3e7675d1867168f2e6",
+      "hash": "2655c5b3ef8ca4125f6c540f6f874c5917959ebb34057067c89f8ba74c9c09fc",
       "structure": "lwjgl-opengl-3.3.2-natives-macos-arm64.jar",
-      "size": 42490
+      "size": 39239,
+      "platform": [
+        {
+          "name": "macos",
+          "arch": "aarch64"
+        }
+      ]
     },
     {
       "name": "lwjgl-opengl-3.3.2-natives-macos.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/lwjgl-opengl-3.3.2-natives-macos.jar",
-      "hash": "0c6a78c4e696deaddefd8346b4c13883704b36a890003075a33ccba2d1a13c2d",
+      "hash": "efd285ad18e78edb22de09cdac6a9a4fb42ad715b27f439dd5256454ebf5efdc",
       "structure": "lwjgl-opengl-3.3.2-natives-macos.jar",
-      "size": 41485
+      "size": 38018,
+      "platform": [
+        {
+          "name": "macos",
+          "arch": "x86_64"
+        }
+      ]
     },
     {
       "name": "lwjgl-opengl-3.3.2-natives-windows-arm64.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/lwjgl-opengl-3.3.2-natives-windows-arm64.jar",
-      "hash": "f8ab8ceac5a5b3e53f59ef4c717c3d4434cb7fa33969f240489d539f572c33b0",
+      "hash": "ace27c039808e11033cc850610afc88c910df10e35e776361890954c6a287c48",
       "structure": "lwjgl-opengl-3.3.2-natives-windows-arm64.jar",
-      "size": 83132
+      "size": 74596,
+      "platform": [
+        {
+          "name": "windows",
+          "arch": "aarch64"
+        }
+      ]
     },
     {
       "name": "lwjgl-opengl-3.3.2-natives-windows-x86.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/lwjgl-opengl-3.3.2-natives-windows-x86.jar",
-      "hash": "c3a32053bb4c042489f40936926487cdaf33089185b847fb298b84a62b5703ff",
+      "hash": "5b808b534c0d195dd249acc31578a1dd1cfa425b02598c4c499c8866821a7b32",
       "structure": "lwjgl-opengl-3.3.2-natives-windows-x86.jar",
-      "size": 88610
+      "size": 80549,
+      "platform": [
+        {
+          "name": "windows",
+          "arch": "x86"
+        }
+      ]
     },
     {
       "name": "lwjgl-opengl-3.3.2-natives-windows.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/lwjgl-opengl-3.3.2-natives-windows.jar",
-      "hash": "0275a42f91c6bc5f08bdc1f7c7e263058cc99dbed7c710a025e4ad175e9a0edd",
+      "hash": "1936defba0a6eee026c7c6d2642317ed1f115b45e2a16b29e49b6b9cb29f1fe4",
       "structure": "lwjgl-opengl-3.3.2-natives-windows.jar",
-      "size": 101530
+      "size": 91459,
+      "platform": [
+        {
+          "name": "windows",
+          "arch": "amd64"
+        }
+      ]
     },
     {
       "name": "lwjgl-opengl-3.3.2.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/lwjgl-opengl-3.3.2.jar",
-      "hash": "0ebaaf92d306c946ce9d3db25496b9068b7aab782b15966be2544b6a24838038",
+      "hash": "4a3a57842f84b32cf2e1a97ccd4684af25392e83bb71da3ea27b62b4a0d4e568",
       "structure": "lwjgl-opengl-3.3.2.jar",
-      "size": 928871
+      "size": 799398
     },
     {
       "name": "okhttp-3.14.9.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/okhttp-3.14.9.jar",
-      "hash": "2570fab55515cbf881d7a4ceef49fc515490bc027057e666776a2832465aeca0",
+      "hash": "e4439b3b4d6b461b57173c5c90d94e3357e43954898909c7f7e755d14ad8b51c",
       "structure": "okhttp-3.14.9.jar",
-      "size": 430488
+      "size": 379355
     },
     {
       "name": "okio-1.17.2.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/okio-1.17.2.jar",
-      "hash": "f80ce42d2ffac47ad4c47e1d6f980d604d247ceb1a886705cf4581ab0c9fe2b8",
+      "hash": "796a7a4b1e46ab9d6a6733eb073693573245a81c6e15bf59cbc8e51a91765cb6",
       "structure": "okio-1.17.2.jar",
-      "size": 91980
+      "size": 77362
+    },
+    {
+      "name": "client.vmoptions",
+      "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/options/32-bit/client.vmoptions",
+      "hash": "0e962479394738a147c5e7311da611517500468bf187fa89a55e510953979482",
+      "structure": "client.vmoptions",
+      "size": 7,
+      "platform": [
+        {
+          "name": "windows",
+          "arch": "x86"
+        }
+      ]
+    },
+    {
+      "name": "client.vmoptions",
+      "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/options/64-bit/client.vmoptions",
+      "hash": "19863739e0baf569b1100066875e28e66c8cc4775ce87dd0c42e9126fc8ed7b2",
+      "structure": "client.vmoptions",
+      "size": 7,
+      "platform": [
+        {
+          "name": "windows",
+          "arch": "amd64"
+        },
+        {
+          "name": "windows",
+          "arch": "aarch64"
+        },
+        {
+          "name": "linux",
+          "arch": "amd64"
+        },
+        {
+          "name": "linux",
+          "arch": "aarch64"
+        },
+        {
+          "name": "macos",
+          "arch": "x86_64"
+        },
+        {
+          "name": "macos",
+          "arch": "aarch64"
+        }
+      ]
     },
     {
       "name": "protobuf-javalite-3.21.12.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/protobuf-javalite-3.21.12.jar",
-      "hash": "cf678ab3fbc992f4b4654a86c03557c21904d635202b67688fcb2eca442c2d40",
+      "hash": "5ed489d0648efae8f622e19a8127a98af7ba612a44002405627ef9cbb3df933c",
       "structure": "protobuf-javalite-3.21.12.jar",
-      "size": 703181
+      "size": 603358
     },
     {
       "name": "rlawt-1.8.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/rlawt-1.8.jar",
-      "hash": "24f9b6d77d8de814a8dacddf9c4e2227da70459375ca72cc961ae81d33eff75a",
+      "hash": "1d84fb1ce1f1de2d476ad5aa15bbeeb5f03bd56dcf2de524ed2fd921d91cf9ac",
       "structure": "rlawt-1.8.jar",
-      "size": 237113
+      "size": 226319
     },
     {
       "name": "rsyntaxtextarea-3.1.2.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/rsyntaxtextarea-3.1.2.jar",
-      "hash": "5333ffa1166c54853d784943c5c44326a5e27e1613de2c07819ae12afe207097",
+      "hash": "b5a149b19a5a1ec495a5279a0f9616ef86333c7017be13c64f1646e8f10cc405",
       "structure": "rsyntaxtextarea-3.1.2.jar",
-      "size": 1209918
+      "size": 1038965
     },
     {
       "name": "runelite-api-1.13.9-SNAPSHOT.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/runelite-api-1.13.9-SNAPSHOT.jar",
-      "hash": "bf87a8c9d121ef6da6492af778e5f5ed5d75fc6947fffb50f309c30aafb26c02",
+      "hash": "c7e52e3868eb8e12273ac0b7e6f47d3c7075ded1956010fe0c2feae593e6ac88",
       "structure": "runelite-api-1.13.9-SNAPSHOT.jar",
-      "size": 5699678
+      "size": 2260448
     },
     {
       "name": "slf4j-api-1.7.25.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/slf4j-api-1.7.25.jar",
-      "hash": "18c4a0095d5c1da6b817592e767bb23d29dd2f560ad74df75ff3961dbde25b79",
+      "hash": "27b2f78834aac13411eb8cd98d3b65c407f8bf1bfd4855635a2856e89ef5208c",
       "structure": "slf4j-api-1.7.25.jar",
-      "size": 41203
+      "size": 33838
     }
   ]
 }
