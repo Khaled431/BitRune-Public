@@ -42,6 +42,36 @@
     "-Dswing.aatext=true"
   ],
   "projectVersion": "209.0.0",
+  "clients": {
+    "hdos": true,
+    "native": false
+  },
+  "launcherUpdates": [
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "version": "2.3.0",
+      "url": "https://github.com/Khaled431/BitRune-Public/raw/master/launcher/2.3.0/BitruneSetup.exe",
+      "sha256": "64879997a1abf2d6eefb08e7d6df2ca69b710bd947985d93fa0fce1c69dd3f37",
+      "size": 31831077
+    },
+    {
+      "os": "windows",
+      "arch": "x86",
+      "version": "2.3.0",
+      "url": "https://github.com/Khaled431/BitRune-Public/raw/master/launcher/2.3.0/BitruneSetup32.exe",
+      "sha256": "a65fd80cf61c06c9e41acd54e0215e25af404f2ff5d656b57284b90d825961a5",
+      "size": 27583029
+    },
+    {
+      "os": "macos",
+      "version": "2.3.0"
+    },
+    {
+      "os": "linux",
+      "version": "2.3.0"
+    }
+  ],
   "artifacts": [
     {
       "name": "117hd-desktop-1.5.2.7-bitrune.jar",
