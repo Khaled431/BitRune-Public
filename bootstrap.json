@@ -77,9 +77,9 @@
     {
       "name": "117hd-desktop-1.5.2.7-bitrune.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/117hd-desktop-1.5.2.7-bitrune.jar",
-      "hash": "7d398f4c91cacacf8df5526ac73827172d9ac83584a8e1c75943f587a5bc9363",
+      "hash": "9155b5891b4546fd0242c31f1cfb26676d75d2fac25f5fcd8ff5bc7696e46146",
       "structure": "117hd-desktop-1.5.2.7-bitrune.jar",
-      "size": 8903909
+      "size": 8904412
     },
     {
       "name": "aopalliance-1.0.jar",
@@ -105,9 +105,55 @@
     {
       "name": "client-1.13.9-SNAPSHOT.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/client-1.13.9-SNAPSHOT.jar",
-      "hash": "c0a9b3c78493f82fb57936757e67543541590614a6834258a9d2fb64afc2dd5d",
+      "hash": "9b4ba327a121a5797fa1b8317702d538399d500d3a1a18809ef97a3f0c3be028",
       "structure": "client-1.13.9-SNAPSHOT.jar",
-      "size": 5443104
+      "size": 6443491
+    },
+    {
+      "name": "client.vmoptions",
+      "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/options/32-bit/client.vmoptions",
+      "hash": "0e962479394738a147c5e7311da611517500468bf187fa89a55e510953979482",
+      "structure": "client.vmoptions",
+      "size": 7,
+      "platform": [
+        {
+          "name": "windows",
+          "arch": "x86"
+        }
+      ]
+    },
+    {
+      "name": "client.vmoptions",
+      "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/options/64-bit/client.vmoptions",
+      "hash": "19863739e0baf569b1100066875e28e66c8cc4775ce87dd0c42e9126fc8ed7b2",
+      "structure": "client.vmoptions",
+      "size": 7,
+      "platform": [
+        {
+          "name": "windows",
+          "arch": "amd64"
+        },
+        {
+          "name": "windows",
+          "arch": "aarch64"
+        },
+        {
+          "name": "linux",
+          "arch": "amd64"
+        },
+        {
+          "name": "linux",
+          "arch": "aarch64"
+        },
+        {
+          "name": "macos",
+          "arch": "x86_64"
+        },
+        {
+          "name": "macos",
+          "arch": "aarch64"
+        }
+      ]
     },
     {
       "name": "commons-lang3-3.7.jar",
@@ -175,9 +221,9 @@
     {
       "name": "injected-client-1.13.9-SNAPSHOT.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/injected-client-1.13.9-SNAPSHOT.jar",
-      "hash": "a301925723da1945ec4df7a7fa7c759ed473c274eae89d6f606d06ea10cb9946",
+      "hash": "e16fa63770b5839772aa569523f440ffa38f3c309b7f2fb9e7b2f3b7c49d437a",
       "structure": "injected-client-1.13.9-SNAPSHOT.jar",
-      "size": 1367898
+      "size": 1367874
     },
     {
       "name": "jagexauth-0.3.jar",
@@ -192,6 +238,13 @@
       "hash": "8419949a5359a6c9c545fb8f8e29e7abb0248963affe6c5296ecdbc656981fca",
       "structure": "javax.inject-1.jar",
       "size": 2191
+    },
+    {
+      "name": "javet-6.0.5.jar",
+      "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/javet-6.0.5.jar",
+      "size": 532874,
+      "hash": "c027f558d9c58f040d66b556d3ab1d2848619cc2a81360e7aa5afd25289925e8",
+      "structure": "javet-6.0.5.jar"
     },
     {
       "name": "jna-5.9.0.jar",
@@ -472,52 +525,6 @@
       "hash": "796a7a4b1e46ab9d6a6733eb073693573245a81c6e15bf59cbc8e51a91765cb6",
       "structure": "okio-1.17.2.jar",
       "size": 77362
-    },
-    {
-      "name": "client.vmoptions",
-      "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/options/32-bit/client.vmoptions",
-      "hash": "0e962479394738a147c5e7311da611517500468bf187fa89a55e510953979482",
-      "structure": "client.vmoptions",
-      "size": 7,
-      "platform": [
-        {
-          "name": "windows",
-          "arch": "x86"
-        }
-      ]
-    },
-    {
-      "name": "client.vmoptions",
-      "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/options/64-bit/client.vmoptions",
-      "hash": "19863739e0baf569b1100066875e28e66c8cc4775ce87dd0c42e9126fc8ed7b2",
-      "structure": "client.vmoptions",
-      "size": 7,
-      "platform": [
-        {
-          "name": "windows",
-          "arch": "amd64"
-        },
-        {
-          "name": "windows",
-          "arch": "aarch64"
-        },
-        {
-          "name": "linux",
-          "arch": "amd64"
-        },
-        {
-          "name": "linux",
-          "arch": "aarch64"
-        },
-        {
-          "name": "macos",
-          "arch": "x86_64"
-        },
-        {
-          "name": "macos",
-          "arch": "aarch64"
-        }
-      ]
     },
     {
       "name": "protobuf-javalite-3.21.12.jar",
