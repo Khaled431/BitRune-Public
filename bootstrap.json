@@ -10,7 +10,7 @@
     "-XX:+UseParNewGC",
     "-Djna.nosys=true"
   ],
-  "buildCommit": "3354429440f22cedb3f7ea072b300fa437fce900",
+  "buildCommit": "d2a5c05a340bb6901873d50b86711ea9334da209",
   "launcherJvm11Arguments": [
     "-XX:+DisableAttachMechanism",
     "-Drunelite.launcher.nojvm=true",
@@ -105,9 +105,9 @@
     {
       "name": "client-1.13.9-SNAPSHOT.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/client-1.13.9-SNAPSHOT.jar",
-      "hash": "9b4ba327a121a5797fa1b8317702d538399d500d3a1a18809ef97a3f0c3be028",
+      "hash": "425366e4e682c60580e55b6d858ba404b4670dcb89db64894256c19cc2621a7c",
       "structure": "client-1.13.9-SNAPSHOT.jar",
-      "size": 6443491
+      "size": 14313378
     },
     {
       "name": "client.vmoptions",
@@ -221,9 +221,9 @@
     {
       "name": "injected-client-1.13.9-SNAPSHOT.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/injected-client-1.13.9-SNAPSHOT.jar",
-      "hash": "e16fa63770b5839772aa569523f440ffa38f3c309b7f2fb9e7b2f3b7c49d437a",
+      "hash": "dd97e3c5453f5b4ec26e90a898e818bd40dbb95d9650be25d9acce2dec3ceb2d",
       "structure": "injected-client-1.13.9-SNAPSHOT.jar",
-      "size": 1367874
+      "size": 1471471
     },
     {
       "name": "jagexauth-0.3.jar",
@@ -550,9 +550,9 @@
     {
       "name": "runelite-api-1.13.9-SNAPSHOT.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/runelite-api-1.13.9-SNAPSHOT.jar",
-      "hash": "c7e52e3868eb8e12273ac0b7e6f47d3c7075ded1956010fe0c2feae593e6ac88",
+      "hash": "d98d07af90c8da35959d910f094d4a790c7cf95107cb3593d095f6269691511c",
       "structure": "runelite-api-1.13.9-SNAPSHOT.jar",
-      "size": 2260448
+      "size": 2265291
     },
     {
       "name": "slf4j-api-1.7.25.jar",
