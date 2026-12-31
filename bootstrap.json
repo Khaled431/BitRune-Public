@@ -105,9 +105,9 @@
     {
       "name": "client-1.13.9-SNAPSHOT.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/client-1.13.9-SNAPSHOT.jar",
-      "hash": "5e8ace3ebd56af254f848d833ed5a31983e17a38ad10ba3593e84ac96c7815e6",
+      "hash": "a7c1dd2a5afae177a364714e8cb396d04dad1bf201f11e54a40d904fa748382f",
       "structure": "client-1.13.9-SNAPSHOT.jar",
-      "size": 14313990
+      "size": 14313636
     },
     {
       "name": "client.vmoptions",
@@ -221,9 +221,9 @@
     {
       "name": "injected-client-1.13.9-SNAPSHOT.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/injected-client-1.13.9-SNAPSHOT.jar",
-      "hash": "df3e2d8b71aac9c80de24cb89b62425c19007ee5d7a56704ae90cef72c8854c3",
+      "hash": "dd97e3c5453f5b4ec26e90a898e818bd40dbb95d9650be25d9acce2dec3ceb2d",
       "structure": "injected-client-1.13.9-SNAPSHOT.jar",
-      "size": 1472363
+      "size": 1471471
     },
     {
       "name": "jagexauth-0.3.jar",
