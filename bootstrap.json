@@ -10,7 +10,7 @@
     "-XX:+UseParNewGC",
     "-Djna.nosys=true"
   ],
-  "buildCommit": "0895c1b85444ad2c3aebbace73582b540843be04",
+  "buildCommit": "ea5c1605443310b1c01f2ec2231a6247fde7bbff",
   "launcherJvm11Arguments": [
     "-XX:+DisableAttachMechanism",
     "-Drunelite.launcher.nojvm=true",
@@ -105,9 +105,9 @@
     {
       "name": "client-1.13.9-SNAPSHOT.jar",
       "path": "https://github.com/Khaled431/BitRune-Public/raw/master/release/client-1.13.9-SNAPSHOT.jar",
-      "hash": "b87dcb1585b21e65e087e3d48b2b74a986af0371beb0b2d37d53d90e66cea094",
+      "hash": "1c4fa17ac1416592c31c5896df06330d80c485e9a392791d2ab4b0f6454e261e",
       "structure": "client-1.13.9-SNAPSHOT.jar",
-      "size": 15021327
+      "size": 13844525
     },
     {
       "name": "client.vmoptions",
